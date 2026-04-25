@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cài đặt - HRM Portal</title>
+    <meta name="description" content="Cài đặt hệ thống - HRM Portal">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/caidat.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-page">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="sidebar-brand-icon"><span class="material-icons-outlined">grid_view</span></div>
+                <div class="sidebar-brand-text">
+                    <h2>HRM Portal</h2>
+                    <p>QUẢN TRỊ NHÂN SỰ</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="material-icons-outlined">dashboard</span> Bảng
+                    điều khiển</a>
+                <a href="nhanvien.html" class="nav-item"><span class="material-icons-outlined">people</span> Nhân
+                    viên</a>
+                <a href="phongban.html" class="nav-item"><span class="material-icons-outlined">apartment</span> Phòng
+                    ban</a>
+                <a href="luongbong.html" class="nav-item"><span
+                        class="material-icons-outlined">account_balance_wallet</span> Lương bổng</a>
+                <a href="chamcong.html" class="nav-item"><span class="material-icons-outlined">fingerprint</span> Chấm
+                    công</a>
+                <a href="baocao.html" class="nav-item"><span class="material-icons-outlined">assessment</span> Báo
+                    cáo</a>
+                <a href="thongbao.html" class="nav-item"><span class="material-icons-outlined">notifications</span>
+                    Thông báo</a>
+            </nav>
+            <div class="sidebar-health">
+                <h4>System Health</h4>
+                <div class="health-bar">
+                    <div class="health-bar-fill" style="width:92%"></div>
+                </div><span class="health-text">92% OPERATIONAL EFFICIENCY</span>
+            </div>
+            <div class="sidebar-bottom">
+                <a href="caidat.html" class="nav-item active"><span class="material-icons-outlined">settings</span> Cài
+                    đặt</a>
+                <a href="#" class="nav-item nav-item--danger" id="btnLogout"><span
+                        class="material-icons-outlined">logout</span> Đăng xuất</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-search"><span class="material-icons-outlined">search</span><input type="text"
+                        placeholder="Tìm kiếm cài đặt..."></div>
+                <div class="header-spacer"></div>
+                <div class="header-actions">
+                    <button class="header-icon-btn" aria-label="Mở thông báo"><span
+                            class="material-icons-outlined">notifications</span>
+                        <div class="badge"></div>
+                    </button>
+                    <button class="header-icon-btn" aria-label="Trợ giúp"><span
+                            class="material-icons-outlined">help_outline</span></button>
+                </div>
+                <div class="header-user">
+                    <div class="header-user-info">
+                        <h4 id="userName">Admin User</h4>
+                        <p id="userRole">SYSTEM ADMINISTRATOR</p>
+                    </div>
+                    <div class="header-avatar" id="userAvatar">AU</div>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <h1 class="page-title">Cài đặt hệ thống</h1>
+                <p class="page-description">Quản lý cấu hình và thông tin tổ chức.</p>
+
+                <!-- Company Info -->
+                <div class="settings-section">
+                    <div class="settings-section-title">Thông tin công ty</div>
+                    <div class="settings-section-desc">Cập nhật thông tin tổ chức hiển thị trên toàn hệ thống.</div>
+                    <form class="settings-form" id="companyForm">
+                        <div class="settings-row">
+                            <div><label class="settings-label">Tên công ty</label><input class="settings-input"
+                                    name="name" id="cName"></div>
+                            <div><label class="settings-label">Mã số thuế</label><input class="settings-input"
+                                    name="taxCode" id="cTax"></div>
+                        </div>
+                        <div><label class="settings-label">Địa chỉ</label><input class="settings-input" name="address"
+                                id="cAddr"></div>
+                        <div class="settings-row">
+                            <div><label class="settings-label">Số điện thoại</label><input class="settings-input"
+                                    name="phone" id="cPhone"></div>
+                            <div><label class="settings-label">Email</label><input class="settings-input" name="email"
+                                    id="cEmail"></div>
+                        </div>
+                        <div><label class="settings-label">Website</label><input class="settings-input" name="website"
+                                id="cWeb"></div>
+                        <div style="display:flex;justify-content:flex-end"><button type="submit"
+                                class="settings-btn">Lưu thay đổi</button></div>
+                    </form>
+                </div>
+
+                <!-- Roles -->
+                <div class="settings-section">
+                    <div class="settings-section-title">Quản lý vai trò</div>
+                    <div class="settings-section-desc">Các vai trò và quyền hạn trong hệ thống.</div>
+                    <div class="role-grid" id="roleGrid"></div>
+                </div>
+
+                <!-- System Status -->
+                <div class="settings-section">
+                    <div class="settings-section-title">Trạng thái hệ thống</div>
+                    <div class="settings-section-desc">Giám sát tình trạng hoạt động của các dịch vụ.</div>
+                    <div class="system-status">
+                        <div class="system-status-item">
+                            <div class="system-status-dot system-status-dot--ok"></div>
+                            <div class="system-status-info">
+                                <div class="system-status-label">Database</div>
+                                <div class="system-status-value">Hoạt động bình thường</div>
+                            </div>
+                        </div>
+                        <div class="system-status-item">
+                            <div class="system-status-dot system-status-dot--ok"></div>
+                            <div class="system-status-info">
+                                <div class="system-status-label">API Server</div>
+                                <div class="system-status-value">Phản hồi 42ms</div>
+                            </div>
+                        </div>
+                        <div class="system-status-item">
+                            <div class="system-status-dot system-status-dot--ok"></div>
+                            <div class="system-status-info">
+                                <div class="system-status-label">Authentication</div>
+                                <div class="system-status-value">OAuth2 Active</div>
+                            </div>
+                        </div>
+                        <div class="system-status-item">
+                            <div class="system-status-dot system-status-dot--warn"></div>
+                            <div class="system-status-info">
+                                <div class="system-status-label">Email Service</div>
+                                <div class="system-status-value">Đang bảo trì</div>
+                            </div>
+                        </div>
+                        <div class="system-status-item">
+                            <div class="system-status-dot system-status-dot--ok"></div>
+                            <div class="system-status-info">
+                                <div class="system-status-label">Storage</div>
+                                <div class="system-status-value">24.5 / 50 GB</div>
+                            </div>
+                        </div>
+                        <div class="system-status-item">
+                            <div class="system-status-dot system-status-dot--ok"></div>
+                            <div class="system-status-info">
+                                <div class="system-status-label">Backup</div>
+                                <div class="system-status-value">Lần gần nhất: 2h trước</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/mockdata.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/caidat.js"></script>
+</body>
+
+</html>

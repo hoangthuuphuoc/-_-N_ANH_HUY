@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khôi phục mật khẩu - HRM Portal">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>Quên mật khẩu - HRM Portal</title>
+    <!-- CSS: common + page-specific -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/quenmatkhau.css">
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+
+<body>
+    <div class="auth-container">
+        <!-- Left Panel -->
+        <div class="left-panel left-panel--dark">
+            <div class="left-content">
+                <div class="brand">
+                    <div class="brand-icon">
+                        <span class="material-icons-outlined">grid_view</span>
+                    </div>
+                    <span class="brand-name">HRM Portal</span>
+                </div>
+
+                <h1 class="headline">
+                    Khôi phục quyền<br>
+                    truy cập
+                </h1>
+
+                <p class="subtitle">
+                    Đừng lo lắng, chúng tôi sẽ hỗ trợ bạn lấy lại mật khẩu
+                    nhanh chóng để tiếp tục công việc tại Admin Portal.
+                </p>
+            </div>
+
+            <!-- Slide Dots -->
+            <div class="slide-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+            <div class="form-wrapper">
+                <h2 class="form-title">Quên mật khẩu?</h2>
+                <p class="form-subtitle">
+                    Nhập email của bạn để nhận hướng dẫn khôi phục mật khẩu.
+                </p>
+
+                <form id="forgotForm" class="forgot-form">
+                    <div class="form-group">
+                        <label for="email" class="form-label">EMAIL CÔNG TY</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon input-icon--text">@</span>
+                            <input type="email" id="email" placeholder="name@company.com" autocomplete="email">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="btnSubmit">
+                        Gửi yêu cầu khôi phục
+                        <span class="material-icons-outlined btn-arrow">send</span>
+                    </button>
+                </form>
+
+                <a href="dangnhap.html" class="back-link">
+                    <span class="material-icons-outlined">arrow_back</span>
+                    Quay lại Đăng nhập
+                </a>
+
+                <div class="help-box">
+                    <div class="help-icon">
+                        <span class="material-icons-outlined">info</span>
+                    </div>
+                    <div class="help-content">
+                        <p class="help-title">Bạn gặp khó khăn?</p>
+                        <p class="help-text">
+                            Nếu bạn không nhận được email trong vòng 5 phút,
+                            vui lòng kiểm tra thư mục Spam hoặc liên hệ bộ phận
+                            IT tại <a href="mailto:it-support@softhorizon.com"
+                                class="help-email">it-support@softhorizon.com</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/mockdata.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

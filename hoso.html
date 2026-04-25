@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ sơ cá nhân - HRM Portal</title>
+    <meta name="description" content="Hồ sơ cá nhân - HRM Portal">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/layout.css?v=1.0.1">
+    <link rel="stylesheet" href="css/hoso.css?v=1.0.1">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-page">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="sidebar-brand-icon"><span class="material-icons-outlined">grid_view</span></div>
+                <div class="sidebar-brand-text">
+                    <h2>HRM Portal</h2>
+                    <p>QUẢN TRỊ NHÂN SỰ</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="material-icons-outlined">dashboard</span> Bảng
+                    điều khiển</a>
+                <a href="nhanvien.html" class="nav-item"><span class="material-icons-outlined">people</span> Nhân
+                    viên</a>
+                <a href="phongban.html" class="nav-item"><span class="material-icons-outlined">apartment</span> Phòng
+                    ban</a>
+                <a href="luongbong.html" class="nav-item"><span
+                        class="material-icons-outlined">account_balance_wallet</span> Lương bổng</a>
+                <a href="chamcong.html" class="nav-item"><span class="material-icons-outlined">fingerprint</span> Chấm
+                    công</a>
+                <a href="baocao.html" class="nav-item"><span class="material-icons-outlined">assessment</span> Báo
+                    cáo</a>
+                <a href="thongbao.html" class="nav-item"><span class="material-icons-outlined">notifications</span>
+                    Thông báo</a>
+            </nav>
+            <div class="sidebar-health">
+                <h4>System Health</h4>
+                <div class="health-bar">
+                    <div class="health-bar-fill" style="width:92%"></div>
+                </div><span class="health-text">92% OPERATIONAL EFFICIENCY</span>
+            </div>
+            <div class="sidebar-bottom">
+                <a href="caidat.html" class="nav-item"><span class="material-icons-outlined">settings</span> Cài đặt</a>
+                <a href="#" class="nav-item nav-item--danger" id="btnLogout"><span
+                        class="material-icons-outlined">logout</span> Đăng xuất</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <div class="header-search">
+                    <span class="material-icons-outlined">search</span>
+                    <input type="text" placeholder="Tìm kiếm nhanh..." id="globalSearch">
+                </div>
+                <div class="header-spacer"></div>
+                <div class="header-actions">
+                    <button class="header-icon-btn" aria-label="Mở thông báo">
+                        <span class="material-icons-outlined">notifications</span>
+                        <div class="badge"></div>
+                    </button>
+                    <button class="header-icon-btn" aria-label="Trợ giúp">
+                        <span class="material-icons-outlined">help_outline</span>
+                    </button>
+                </div>
+                <div class="header-user">
+                    <div class="header-user-info">
+                        <h4 id="userName">Admin User</h4>
+                        <p id="userRole">SYSTEM ADMINISTRATOR</p>
+                    </div>
+                    <div class="header-avatar" id="userAvatar">AU</div>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+                    <div>
+                        <h1 class="page-title">Hồ sơ cá nhân</h1>
+                        <p class="page-description">Quản lý thông tin và bảo mật tài khoản của bạn.</p>
+                    </div>
+                </div>
+
+                <div class="profile-dashboard">
+                    <!-- PROFILE HEADER -->
+                    <div class="profile-header">
+                        <div class="profile-avatar-container">
+                            <span id="viewAvatar">AU</span>
+                            <img id="avatarPreview" src="" class="profile-avatar-img" alt="Avatar">
+                            <label class="profile-avatar-upload" id="avatarUpload" for="avatarInput">
+                                <span class="material-icons-outlined" style="font-size:16px;">photo_camera</span>
+                                <div>Thay đổi</div>
+                            </label>
+                            <input type="file" id="avatarInput" accept="image/*" style="display:none;">
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="profile-name">
+                                <span id="viewName">Vũ Anh Huy</span>
+                                <span class="status-badge" id="viewStatus">Đang làm</span>
+                            </h2>
+                            <p class="profile-job" id="viewJob">Senior Frontend Developer · Kỹ thuật</p>
+                            <div class="profile-meta">
+                                <div class="profile-meta-item">
+                                    <span class="material-icons-outlined">badge</span> ID: <strong
+                                        id="viewEmpId">EMP001</strong>
+                                </div>
+                                <div class="profile-meta-item">
+                                    <span class="material-icons-outlined">mail</span> <span
+                                        id="viewEmailHeader">huy@hrm.com</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="profile-actions view-mode">
+                            <button class="btn btn-primary" id="btnEditProfile">
+                                <span class="material-icons-outlined">edit</span> Chỉnh sửa hồ sơ
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- GRID LAYOUT -->
+                    <div class="profile-grid">
+
+                        <!-- LEFT COLUMN -->
+                        <div style="display:flex;flex-direction:column;gap:24px">
+
+                            <!-- INFO CARD (VIEW/EDIT) -->
+                            <div class="profile-section">
+                                <div class="profile-section-header">
+                                    <h3 class="profile-section-title"><span
+                                            class="material-icons-outlined">account_circle</span> Thông tin cá nhân</h3>
+                                    <div class="edit-form">
+                                        <div style="display:flex;gap:8px">
+                                            <button class="btn-outline" id="btnCancelEdit" type="button">Hủy</button>
+                                            <button class="btn btn-primary" id="btnSaveProfile" form="formPersonal"
+                                                type="submit">Lưu thay đổi</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- VIEW INFO -->
+                                <div class="detail-grid view-mode">
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">badge</span> Họ và tên</span><span
+                                            class="detail-value" id="vName"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">cake</span> Ngày sinh</span><span
+                                            class="detail-value" id="vDob"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">wc</span> Giới tính</span><span
+                                            class="detail-value" id="vGender"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">pin</span> CCCD/CMND</span><span
+                                            class="detail-value" id="vCccd"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">mail</span> Email cá nhân</span><span
+                                            class="detail-value" id="vEmail"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">phone</span> Điện thoại</span><span
+                                            class="detail-value" id="vPhone"></span></div>
+                                    <div class="detail-item" style="grid-column:1/-1"><span class="detail-label"><span
+                                                class="material-icons-outlined">home</span> Địa chỉ</span><span
+                                            class="detail-value" id="vAddress"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">volunteer_activism</span> Tình trạng hôn
+                                            nhân</span><span class="detail-value" id="vMarriage"></span></div>
+                                    <div class="detail-item"><span class="detail-label"><span
+                                                class="material-icons-outlined">healing</span> Người liên hệ khẩn
+                                            cấp</span><span class="detail-value" id="vEmergency"></span></div>
+                                </div>
+
+                                <!-- EDIT INFO -->
+                                <form id="formPersonal" class="edit-form">
+                                    <div class="modal-form-row">
+                                        <div class="modal-form-group"><label class="modal-form-label">Họ và tên
+                                                *</label><input type="text" class="modal-form-input" name="name"></div>
+                                        <div class="modal-form-group"><label class="modal-form-label">Ngày
+                                                sinh</label><input type="date" class="modal-form-input" name="dob">
+                                        </div>
+                                    </div>
+                                    <div class="modal-form-row">
+                                        <div class="modal-form-group"><label class="modal-form-label">Giới
+                                                tính</label><select class="modal-form-select" name="gender">
+                                                <option>Nam</option>
+                                                <option>Nữ</option>
+                                                <option>Khác</option>
+                                            </select></div>
+                                        <div class="modal-form-group"><label
+                                                class="modal-form-label">CCCD/CMND</label><input type="text"
+                                                class="modal-form-input" name="cccd" placeholder="Số CCCD 12 số"></div>
+                                    </div>
+                                    <div class="modal-form-row">
+                                        <div class="modal-form-group"><label class="modal-form-label">Email
+                                                *</label><input type="email" class="modal-form-input" name="email">
+                                        </div>
+                                        <div class="modal-form-group"><label class="modal-form-label">Số điện thoại
+                                                *</label><input type="tel" class="modal-form-input" name="phone"></div>
+                                    </div>
+                                    <div class="modal-form-group"><label class="modal-form-label">Địa chỉ</label><input
+                                            type="text" class="modal-form-input" name="address"
+                                            placeholder="Nhập địa chỉ nhà..."></div>
+                                    <div class="modal-form-row">
+                                        <div class="modal-form-group"><label class="modal-form-label">Hôn
+                                                nhân</label><select class="modal-form-select" name="marriage">
+                                                <option>Độc thân</option>
+                                                <option>Đã kết hôn</option>
+                                            </select></div>
+                                        <div class="modal-form-group"><label class="modal-form-label">Liên hệ khẩn
+                                                cấp</label><input type="text" class="modal-form-input" name="emergency"
+                                                placeholder="Ví dụ: Nguyễn Văn A - 0912345678"></div>
+                                    </div>
+                                </form>
+                            </div>
+
+                            <!-- WORK INFO -->
+                            <div class="profile-section">
+                                <div class="profile-section-header" style="margin-bottom:20px;padding-bottom:12px">
+                                    <h3 class="profile-section-title"><span class="material-icons-outlined">work</span>
+                                        Thông tin công việc</h3>
+                                </div>
+                                <div class="detail-grid">
+                                    <div class="detail-item"><span class="detail-label">Mã nhân viên</span><span
+                                            class="detail-value" id="wId"></span></div>
+                                    <div class="detail-item"><span class="detail-label">Phòng ban</span><span
+                                            class="detail-value" id="wDept"></span></div>
+                                    <div class="detail-item"><span class="detail-label">Chức vụ</span><span
+                                            class="detail-value" id="wPos"></span></div>
+                                    <div class="detail-item"><span class="detail-label">Quản lý trực tiếp</span><span
+                                            class="detail-value" id="wManager"></span></div>
+                                    <div class="detail-item"><span class="detail-label">Ngày vào làm</span><span
+                                            class="detail-value" id="wJoin"></span></div>
+                                    <div class="detail-item"><span class="detail-label">Loại hợp đồng</span><span
+                                            class="detail-value" id="wContract"></span></div>
+                                    <div class="detail-item" data-role="admin,hr"><span class="detail-label">Lương cơ
+                                            bản</span><span class="detail-value" id="wSalary"></span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT COLUMN -->
+                        <div style="display:flex;flex-direction:column;gap:24px">
+
+                            <!-- SECURITY CARD -->
+                            <div class="profile-section">
+                                <div class="profile-section-header" style="margin-bottom:16px;padding-bottom:16px">
+                                    <h3 class="profile-section-title"><span
+                                            class="material-icons-outlined">shield</span> Bảo mật & Tài khoản</h3>
+                                </div>
+                                <div class="security-list">
+                                    <div class="security-item">
+                                        <div class="security-info">
+                                            <h4>Đổi mật khẩu</h4>
+                                            <p>Cập nhật mật khẩu để bảo vệ tài khoản</p>
+                                        </div>
+                                        <button class="table-action-btn" id="btnChangePwd" aria-label="Đổi mật khẩu"
+                                            style="background:var(--n-100);color:var(--n-800);padding:8px;border-radius:8px"><span
+                                                class="material-icons-outlined">edit</span></button>
+                                    </div>
+                                    <div class="security-item">
+                                        <div class="security-info">
+                                            <h4>Xác thực 2 lớp (2FA)</h4>
+                                            <p>Bảo vệ bổ sung với thiết bị di động</p>
+                                        </div>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" id="toggle2FA">
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="security-item">
+                                        <div class="security-info">
+                                            <h4>Vai trò hệ thống</h4>
+                                            <p id="secRole">EMPLOYEE</p>
+                                        </div>
+                                    </div>
+                                    <div class="security-item">
+                                        <div class="security-info">
+                                            <h4>Email đăng nhập</h4>
+                                            <p id="secEmail"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="margin-top:24px">
+                                    <button class="btn-outline"
+                                        style="width:100%;color:var(--danger);border-color:var(--danger)"
+                                        id="btnLogoutOther">
+                                        <span class="material-icons-outlined">phonelink_erase</span> Đăng xuất thiết bị
+                                        khác
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/mockdata.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/layout.js?v=1.0.1"></script>
+    <script src="js/hoso.js?v=1.0.1"></script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+/* HRM Portal — Đăng nhập (page-specific) */
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-5);
+}
+
+.remember-row {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    cursor: pointer;
+    font-size: var(--text-sm);
+    color: var(--n-600);
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.custom-checkbox {
+    display: none;
+}
+
+.checkbox-label {
+    font-size: var(--text-sm);
+    color: var(--n-600);
+    user-select: none;
+}

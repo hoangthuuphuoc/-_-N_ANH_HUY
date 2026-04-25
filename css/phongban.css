@@ -1,0 +1,102 @@
+/* ============================================
+   Phòng ban — Page Styles
+   ============================================ */
+
+.dept-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.dept-card {
+    background: var(--surface-card);
+    border: 1.5px solid var(--n-150);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    transition: all var(--duration-normal) var(--ease-out);
+    position: relative;
+    overflow: hidden;
+}
+
+.dept-card:hover {
+    border-color: var(--accent-muted);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.dept-card-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.dept-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.dept-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.dept-card-actions {
+    display: flex;
+    gap: 4px;
+}
+
+.dept-card-name {
+    font-size: var(--text-lg);
+    font-weight: var(--w-bold);
+    color: var(--n-900);
+    margin-bottom: 4px;
+}
+
+.dept-card-desc {
+    font-size: var(--text-xs);
+    color: var(--n-400);
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.dept-card-meta {
+    display: flex;
+    gap: 20px;
+}
+
+.dept-card-meta-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.dept-card-meta-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--n-400);
+    letter-spacing: 0.06em;
+}
+
+.dept-card-meta-value {
+    font-size: var(--text-sm);
+    font-weight: var(--w-bold);
+    color: var(--n-800);
+    margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+    .dept-grid {
+        grid-template-columns: 1fr;
+    }
+}

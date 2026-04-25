@@ -1,0 +1,105 @@
+/* HRM Portal — Quên mật khẩu (Indigo-Blue palette) */
+
+.forgot-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-5);
+}
+
+.btn-arrow {
+    font-size: 16px !important;
+    vertical-align: middle;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    font-size: var(--text-sm);
+    font-weight: var(--w-bold);
+    color: var(--accent);
+    margin-top: var(--sp-6);
+    margin-bottom: var(--sp-6);
+    transition: color var(--duration-fast);
+}
+
+.back-link:hover {
+    color: var(--accent-hover);
+}
+
+.back-link span {
+    font-size: 18px;
+}
+
+/* Help box — accent tinted */
+.help-box {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--sp-4);
+    padding: var(--sp-5);
+    background: var(--accent-subtle);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--accent-muted);
+}
+
+.help-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    background: oklch(0.88 0.06 265);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.help-icon span {
+    font-size: 18px;
+    color: var(--accent);
+}
+
+.help-title {
+    font-size: var(--text-sm);
+    font-weight: var(--w-bold);
+    color: var(--n-800);
+    margin-bottom: var(--sp-1);
+}
+
+.help-text {
+    font-size: var(--text-sm);
+    color: var(--n-500);
+    line-height: 1.6;
+}
+
+.help-email {
+    color: var(--accent);
+    font-weight: var(--w-bold);
+    transition: color var(--duration-fast);
+}
+
+.help-email:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+/* Slide dots */
+.slide-dots {
+    display: flex;
+    gap: var(--sp-2);
+    margin-top: auto;
+    padding-top: var(--sp-8);
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: oklch(1 0 0 / 0.25);
+    transition: all var(--duration-fast);
+}
+
+.dot.active {
+    background: oklch(1 0 0 / 0.85);
+    width: 24px;
+    border-radius: 4px;
+}
